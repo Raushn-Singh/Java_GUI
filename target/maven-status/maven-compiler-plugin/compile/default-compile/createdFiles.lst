@@ -1,0 +1,11 @@
+com\training\ducat\dao\StudentDao.class
+com\training\ducat\model\Student.class
+com\training\ducat\dao\impl\StudentDaoImpl.class
+com\training\ducat\util\JavaMailApi$1.class
+com\training\ducat\util\JavaMailApi.class
+com\training\ducat\Main.class
+com\training\ducat\util\ConnectionFactory.class
+com\training\ducat\util\PropertyLoader.class
+com\training\ducat\util\SendEmail.class
+.netbeans_automatic_build
+com\training\ducat\util\ReadEmail.class
